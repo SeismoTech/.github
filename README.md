@@ -1,8 +1,6 @@
 # .github
 
 The public profile of Seismo Technologies at [github.com/SeismoTech](https://github.com/SeismoTech).
-GitHub shows `profile/README.md` of this public repository on the organization page to everyone who
-is not a member of the organization.
+GitHub shows `profile/README.md` on the organization page.
 
-The banner, `profile/assets/seismotech-header.svg`, is generated together with the one of the page
-for members; change it there and copy it here.
+To learn about the product, visit [8layers.io](https://8layers.io).
